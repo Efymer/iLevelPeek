@@ -1,5 +1,9 @@
 # Changelog
 
+## [v1.2.2]
+
+- Update for World of Warcraft 12.1.7 — v1.2.2
+
 ## [v1.2.1]
 
 - Update for World of Warcraft 12.1.5 — v1.2.1
